@@ -1,0 +1,54 @@
+[
+  {
+    "name": "user",
+    "fields": [
+      {
+        "name": "Name",
+        "type": "text",
+        "description": "User's full name",
+        "options": null
+      },
+      {
+        "name": "Email",
+        "type": "text",
+        "description": "User's email address",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "User's password",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "project",
+    "fields": [
+      {
+        "name": "Title",
+        "type": "text",
+        "description": "Project title",
+        "options": null
+      },
+      {
+        "name": "Slug",
+        "type": "text",
+        "description": "Unique URL slug for published project",
+        "options": null
+      },
+      {
+        "name": "HtmlContent",
+        "type": "text",
+        "description": "Generated HTML content",
+        "options": null
+      },
+      {
+        "name": "UserId",
+        "type": "text",
+        "description": "Owner user ID",
+        "options": null
+      }
+    ]
+  }
+]
